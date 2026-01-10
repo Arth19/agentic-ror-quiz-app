@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+agent_q1_correct:
+  question: agent_q1
+  content: It can perceive and act independently
+  is_correct: true
+
+agent_q1_wrong:
+  question: agent_q1
+  content: It runs faster
+  is_correct: false
+
+agent_q2_correct:
+  question: agent_q2
+  content: Working toward specific objectives
+  is_correct: true
+
+agent_q2_wrong:
+  question: agent_q2
+  content: Following strict commands
+  is_correct: false

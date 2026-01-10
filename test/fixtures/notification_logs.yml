@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  quiz_attempt: one
+  status: MyString
+  retry_count: 1
+  sent_at: 2026-01-09 20:32:46
+  error_message: MyText
+
+two:
+  quiz_attempt: two
+  status: MyString
+  retry_count: 1
+  sent_at: 2026-01-09 20:32:46
+  error_message: MyText

@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+agent_q1:
+  quiz: agent_fundamentals
+  content: What is an autonomous agent?
+  explanation: An autonomous agent can act independently
+  position: 1
+
+agent_q2:
+  quiz: agent_fundamentals
+  content: What is goal-oriented behavior?
+  explanation: Goal-oriented means working toward objectives
+  position: 2

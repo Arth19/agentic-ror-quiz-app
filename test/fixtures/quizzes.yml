@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+agent_fundamentals:
+  title: Agent Fundamentals
+  description: Test your knowledge of AI agents
+
+prompt_engineering:
+  title: Prompt Engineering Best Practices
+  description: Master the art of prompt design

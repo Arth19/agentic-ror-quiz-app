@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  quiz: one
+  score: 1
+  total_questions: 1
+  percentage: 9.99
+  feedback_message: MyText
+  completed_at: 2026-01-09 20:32:45
+
+two:
+  user: two
+  quiz: two
+  score: 1
+  total_questions: 1
+  percentage: 9.99
+  feedback_message: MyText
+  completed_at: 2026-01-09 20:32:45
